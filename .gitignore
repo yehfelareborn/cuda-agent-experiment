@@ -1,0 +1,11 @@
+# 編譯產物
+kernels/cuda_kernel_*/
+kernels/test_double/
+__pycache__/
+*.so
+*.o
+*.d
+
+# 不上傳 API Key 相關
+.env
+*.key
